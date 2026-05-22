@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.dao.PingjiafankuiDao">
+
+	<!-- 可根据自己的需求，是否要使用 -->
+    <resultMap type="com.entity.PingjiafankuiEntity" id="pingjiafankuiMap">
+        <result property="weixiudanhao" column="weixiudanhao"/>
+        <result property="yonghuming" column="yonghuming"/>
+        <result property="xingming" column="xingming"/>
+        <result property="lianxidianhua" column="lianxidianhua"/>
+        <result property="weixiuxiangmu" column="weixiuxiangmu"/>
+        <result property="weixiuleixing" column="weixiuleixing"/>
+        <result property="shebeimingcheng" column="shebeimingcheng"/>
+        <result property="zongfeiyong" column="zongfeiyong"/>
+        <result property="pingjiashijian" column="pingjiashijian"/>
+        <result property="weixiugonghao" column="weixiugonghao"/>
+        <result property="weixiuxingming" column="weixiuxingming"/>
+        <result property="fuwutaidu" column="fuwutaidu"/>
+        <result property="jishushuiping" column="jishushuiping"/>
+        <result property="shixiao" column="shixiao"/>
+        <result property="pingjia" column="pingjia"/>
+        <result property="xianchangzhaopian" column="xianchangzhaopian"/>
+    </resultMap>
+
+	<select id="selectListVO"
+		resultType="com.entity.vo.PingjiafankuiVO" >
+		SELECT * FROM pingjiafankui  pingjiafankui         
+        <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectVO"
+		resultType="com.entity.vo.PingjiafankuiVO" >
+		SELECT  pingjiafankui.* FROM pingjiafankui  pingjiafankui 	
+ 		<where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+
+    <select id="selectListView"
+		resultType="com.entity.view.PingjiafankuiView" >
+
+		SELECT  pingjiafankui.* FROM pingjiafankui  pingjiafankui 	        
+        <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectView"
+		resultType="com.entity.view.PingjiafankuiView" >
+		SELECT * FROM pingjiafankui  pingjiafankui <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+
+
+</mapper>

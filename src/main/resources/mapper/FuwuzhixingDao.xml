@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.dao.FuwuzhixingDao">
+
+	<!-- 可根据自己的需求，是否要使用 -->
+    <resultMap type="com.entity.FuwuzhixingEntity" id="fuwuzhixingMap">
+        <result property="weixiudanhao" column="weixiudanhao"/>
+        <result property="yonghuming" column="yonghuming"/>
+        <result property="xingming" column="xingming"/>
+        <result property="lianxidianhua" column="lianxidianhua"/>
+        <result property="weixiuxiangmu" column="weixiuxiangmu"/>
+        <result property="weixiuleixing" column="weixiuleixing"/>
+        <result property="shebeimingcheng" column="shebeimingcheng"/>
+        <result property="xinghao" column="xinghao"/>
+        <result property="pinpai" column="pinpai"/>
+        <result property="weixiushijian" column="weixiushijian"/>
+        <result property="weixiugonghao" column="weixiugonghao"/>
+        <result property="weixiuxingming" column="weixiuxingming"/>
+        <result property="guzhangyuanyin" column="guzhangyuanyin"/>
+        <result property="weixiufangan" column="weixiufangan"/>
+        <result property="genghuanpeijian" column="genghuanpeijian"/>
+        <result property="xianchangzhaopian" column="xianchangzhaopian"/>
+    </resultMap>
+
+	<select id="selectListVO"
+		resultType="com.entity.vo.FuwuzhixingVO" >
+		SELECT * FROM fuwuzhixing  fuwuzhixing         
+        <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectVO"
+		resultType="com.entity.vo.FuwuzhixingVO" >
+		SELECT  fuwuzhixing.* FROM fuwuzhixing  fuwuzhixing 	
+ 		<where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+
+    <select id="selectListView"
+		resultType="com.entity.view.FuwuzhixingView" >
+
+		SELECT  fuwuzhixing.* FROM fuwuzhixing  fuwuzhixing 	        
+        <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectView"
+		resultType="com.entity.view.FuwuzhixingView" >
+		SELECT * FROM fuwuzhixing  fuwuzhixing <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+
+
+</mapper>
